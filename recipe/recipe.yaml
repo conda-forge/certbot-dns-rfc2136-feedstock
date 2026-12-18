@@ -1,5 +1,5 @@
 context:
-  version: "5.11.0"
+  version: "5.12.1"
 
 package:
   name: certbot-dns-rfc2136
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-rfc2136/certbot_dns_rfc2136-${{ version }}.tar.gz
-  sha256: 6ed4e395de593fabeb1f37c595e3aeb6d6fdc0b0ffdf0b828ce09f6284e83268
+  sha256: a0c93c671b6ac932814f164304d521a7b0f17455f1d936c53d38364274192297
 
 build:
   noarch: python
